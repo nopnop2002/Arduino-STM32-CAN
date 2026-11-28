@@ -47,6 +47,7 @@ If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.
 ```
 
 # Remap CAN port
+STM32F412 has two CAN ports.   
 These GPIOs can be used as CAN.   
 |CAN|RX|TX||
 |:-:|:-:|:-:|:-:|
@@ -57,6 +58,20 @@ These GPIOs can be used as CAN.
 |CAN2|PB5|PB6||
 |CAN2|PB12|PB13||
 |CAN2|PG11|PG12||
+
+STM32F413/423 has three CAN ports.   
+These GPIOs can be used as CAN.   
+|CAN|RX|TX||
+|:-:|:-:|:-:|:-:|
+|CAN1|PA11|PA12||
+|CAN1|PB8|PB9||
+|CAN1|PD0|PD1||
+|CAN1|PG0|PG1|not available on 48/64-pin package|
+|CAN2|PB5|PB6||
+|CAN2|PB12|PB13||
+|CAN2|PG11|PG12||
+|CAN3|PA8|PA15|Not supported|
+|CAN3|PB3|PB4|Not supported|
 
 CAN1_RX mapped to PA11, CAN1_TX mapped to PA12   
 CAN2_RX mapped to PB5 , CAN2_TX mapped to PB6   
