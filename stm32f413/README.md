@@ -4,6 +4,7 @@
 It also works with the following STM32F4 series.   
 - STM32F412
 - STM32F413
+- STM32F423
 
 I used [this](https://github.com/seeers/CAN-Bus-Arduino_Core_STM32) as a reference.
 
@@ -19,7 +20,8 @@ In this example, you can select the CAN port.
 In this example, you can use CAN1 and CAN2 port.   
 
 # CAN Port   
-STM32F412/413 has two CAN ports.   
+STM32F412 has two CAN interfaces.   
+STM32F413/423 has three CAN interfaces, but only CAN1 and CAN2 can be used simultaneously.   
 You specify which port to use.   
 It is possible to use multiple ports simultaneously, but this example does not support this.   
 ```
@@ -28,6 +30,7 @@ It is possible to use multiple ports simultaneously, but this example does not s
 ```
 
 CAN2 is a slave port of CAN1.   
+You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
 If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.   
 ```
  Transceiver              STM32
@@ -44,9 +47,6 @@ If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.
 ```
 
 # Remap CAN port
-STM32F412/413 has two CAN ports.   
-You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
-
 These GPIOs can be used as CAN.   
 |CAN|RX|TX||
 |:-:|:-:|:-:|:-:|
