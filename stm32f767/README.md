@@ -93,3 +93,12 @@ CANInit(CAN_1000KBPS, 3);  // CAN_RX mapped to PD0, CAN_TX mapped to PD1
 The output destination of Serial.print differs depending on the Board Part Number.   
 You need to check variant_generic.h for your board.    
 https://github.com/stm32duino/Arduino_Core_STM32/blob/main/variants/STM32F7xx/
+
+```
+F746B(E-G)T_F746N(E-G)H_F750N8H_F756BGT_F756NGH\variant_DISCO_F746NG.h(267):   #define PIN_SERIAL_TX         PA9
+F746B(E-G)T_F746N(E-G)H_F750N8H_F756BGT_F756NGH\variant_generic.h(297):   #define PIN_SERIAL_TX         PA0
+F765B(G-I)T_F765N(G-I)H_F767B(G-I)T_F767N(G-I)H_F777BIT_F777NIH\variant_generic.h(304):   #define PIN_SERIAL_TX         PA0
+F765I(G-I)(K-T)_F767I(G-I)(K-T)_F777II(K-T)\variant_generic.h(276):   #define PIN_SERIAL_TX         PA0
+F765V(G-I)(H-T)_F767V(G-I)(H-T)_F777VI(H-T)\variant_generic.h(218):   #define PIN_SERIAL_TX         PA0
+F765V(G-I)(H-T)_F767V(G-I)(H-T)_F777VI(H-T)\variant_REMRAM_V1.h(202): #define PIN_SERIAL_TX           PA9
+```
