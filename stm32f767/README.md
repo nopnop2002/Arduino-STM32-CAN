@@ -20,7 +20,7 @@ In this example, you can use CAN1 and CAN2 port.
 
 # CAN Port   
 STM32F746/756 has two CAN ports.   
-STM32F767 has three CAN ports.   
+STM32F767 has three CAN ports, but only CAN1 and CAN2 can be used simultaneously.   
 You specify which port to use.   
 It is possible to use multiple ports simultaneously, but this example does not support this.   
 ```
@@ -29,6 +29,7 @@ It is possible to use multiple ports simultaneously, but this example does not s
 ```
 
 CAN2 is a slave port of CAN1.   
+You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
 If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.   
 ```
  Transceiver              STM32
@@ -46,8 +47,6 @@ If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.
 
 # Remap CAN port
 STM32F746/756 has two CAN ports.   
-You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
-
 These GPIOs can be used as CAN.   
 |CAN|RX|TX||
 |:-:|:-:|:-:|:-:|
@@ -60,8 +59,6 @@ These GPIOs can be used as CAN.
 
 
 STM32F767 has three CAN ports.   
-You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
-
 These GPIOs can be used as CAN.   
 |CAN|RX|TX||
 |:-:|:-:|:-:|:-:|
