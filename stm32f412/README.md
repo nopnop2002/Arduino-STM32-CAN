@@ -1,4 +1,4 @@
-# stm32f413
+# stm32f412
 ![Image](https://github.com/user-attachments/assets/2f2cc078-5c10-417d-bc01-8dfa5e5928d6)
 
 It also works with the following STM32F4 series.   

@@ -9,7 +9,7 @@ Basic Extended CAN(BxCan) communication example for Arduino Core STM32.
 - STM32F303 Development Board.   
 - STM32F405 Development Board.   
 - STM32F407 Development Board.   
-- STM32F413 Development Board.   
+- STM32F412 Development Board.   
 - STM32F446 Development Board.   
 - STM32F722 Development Board.   
 - STM32F767 Development Board.   
@@ -86,8 +86,8 @@ The STM32 transceiver has a terminating resistor.
 - from STM32F407   
 	![Image](https://github.com/user-attachments/assets/3a20d9c8-baf1-4b47-bf0e-40030a1d732a)
 
-- from STM32F413   
-	![stm32f413_transfer](https://github.com/nopnop2002/Arduino-STM32-CAN/assets/6020549/29dc0e5b-e7ab-4aaf-aee2-e57b6185b2a3)
+- from STM32F412   
+	<img width="659" height="486" alt="stm32f412_transfer" src="https://github.com/user-attachments/assets/26ddf15d-8365-4856-a210-ff70e2d24474" />
 
 - from STM32F446   
 	![stm32f446_transfer](https://user-images.githubusercontent.com/6020549/110085501-8900c580-7dd4-11eb-9fb7-311c21800719.jpg)
