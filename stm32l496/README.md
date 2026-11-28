@@ -14,11 +14,34 @@ This example support Extended frame format: with 29 identifier bits.
 - CAN port   
 In this example, you can select the CAN port.   
 
-# Remap CAN port
+# CAN Port   
+STM32L496 has two CAN ports.   
+You specify which port to use.   
+It is possible to use multiple ports simultaneously, but this example does not support this.   
+```
+#define CAN_PORT CAN1 // Using CAN1
+//#define CAN_PORT CAN2 // Using CAN2
+```
 
-STM32L496/4A6 has two CAN ports.   
+CAN2 is a slave port of CAN1.   
 You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
+If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.   
+```
+ Transceiver              STM32
++-----------+         +-----------+ 
+|        CRX|---------|CAN1       |
+|        CTX|---------|CAN1       |
++-----------+         |           |
+                      |           |
+ Transceiver          |           |
++-----------+         |           |
+|        CRX|---------|CAN2       |
+|        CTX|---------|CAN2       |
++-----------+         +-----------+
+```
 
+
+# Remap CAN port
 These GPIOs can be used as CAN.   
 |CAN|RX|TX||
 |:-:|:-:|:-:|:-:|
@@ -28,7 +51,6 @@ These GPIOs can be used as CAN.
 |CAN1|PI9|PH13|Not supported|
 |CAN2|PB5|PB6||
 |CAN2|PB12|PB13||
-
 
 CAN1_RX mapped to PA11, CAN_TX mapped to PA12   
 CAN2_RX mapped to PB5 , CAN2_TX mapped to PB6   
