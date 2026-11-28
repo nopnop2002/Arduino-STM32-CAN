@@ -20,8 +20,8 @@ In this example, you can select the CAN port.
 In this example, you can use CAN1 and CAN2 port.   
 
 # CAN Port   
-STM32F412 has two CAN interfaces.   
-STM32F413/423 has three CAN interfaces, but only CAN1 and CAN2 can be used simultaneously.   
+STM32F412 has two CAN ports.   
+STM32F413/423 has three CAN ports, but only CAN1 and CAN2 can be used simultaneously.   
 You specify which port to use.   
 It is possible to use multiple ports simultaneously, but this example does not support this.   
 ```
