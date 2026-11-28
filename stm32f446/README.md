@@ -33,6 +33,7 @@ It is possible to use multiple ports simultaneously, but this example does not s
 ```
 
 CAN2 is a slave port of CAN1.   
+You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
 If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.   
 ```
  Transceiver              STM32
@@ -49,10 +50,7 @@ If you use the CAN2 port, you need a transceiver for both CAN1 and CAN2.
 ```
 
 # Remap CAN port
-
 STM32F446 has two CAN ports.   
-You can use only CAN1 or both CAN1 and CAN2, but you cannot use only CAN2.   
-
 These GPIOs can be used as CAN.   
 |CAN|RX|TX|
 |:-:|:-:|:-:|
