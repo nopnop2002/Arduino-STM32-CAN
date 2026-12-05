@@ -22,6 +22,7 @@ Basic Extended CAN(BxCan) communication example for Arduino Core STM32.
 - STM32H503 Development Board(Supports FDCAN).   
 - STM32H562 Development Board(Supports FDCAN).   
 - STM32H750 Development Board(Supports FDCAN).   
+- STM32U585 Development Board(Supports FDCAN).   
 - CAN Transceiver.   
 MCP2551/2561/2562(5V)   
 TJA1040/1050/1051/1055(5V)   
@@ -118,6 +119,9 @@ The STM32 transceiver has a terminating resistor.
 
 - from STM32H750   
 	<img width="659" height="486" alt="stm32h750_transfer" src="https://github.com/user-attachments/assets/2e52a409-8b39-4b56-819e-376f26784b3b" />
+
+- from STM32U585   
+	<img width="659" height="486" alt="stm32u585_transfer" src="https://github.com/user-attachments/assets/717378c2-f15d-4db6-ae5c-d10693e8576a" />
 
 # Receiver   
 ![STM32-Receive](https://user-images.githubusercontent.com/6020549/75561089-c2984580-5a89-11ea-80d0-90a2af235b80.jpg)
