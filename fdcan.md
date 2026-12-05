@@ -11,6 +11,7 @@ FDCAN stores the following information in the message RAM.
 - RX FIFO 1   
 - Tx event FIFO   
 - Tx Buffers   
+
 Depending on the STM32 model, either a fixed or a variable memory area is used.   
 This can be verified in the ```FDCAN``` section of the reference manual for each model.   
 In this project, this is specified in ACANFD_STM32_xxx-settings.h.   
