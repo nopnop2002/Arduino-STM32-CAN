@@ -19,7 +19,7 @@ CAN_RX mapped to PB8, CAN_TX mapped to PB9 (not available on 36-pin package)
 
 CAN_RX mapped to PD0, CAN_TX mapped to PD1 (available on 100-pin and 144-pin package)   
 ```
-  settings.mTxPin = PD_1
+  settings.mTxPin = PD_1;
   settings.mRxPin = PD_0;
 ```
 
