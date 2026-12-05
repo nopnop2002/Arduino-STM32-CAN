@@ -1,4 +1,4 @@
-# Differences in FDCAN across boards
+# Differences in FDCAN across models
 - Message RAM   
 - Clock source   
 - GPIO   
