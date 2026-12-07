@@ -1,10 +1,6 @@
 # stm32h723
 <img width="864" height="576" alt="stm32h723_DevelopmentBoard" src="https://github.com/user-attachments/assets/9bc94ccd-7a3e-4be0-bb78-5d94cfd6867d" />
 
-It also works with the following STM32H7 series.   
-- STM32H743   
-- STM32H750   
-
 I based this on [this](https://github.com/pierremolinaro/acanfd-stm32).
 
 # FDCAN port   
