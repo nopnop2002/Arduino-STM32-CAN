@@ -11,8 +11,18 @@ FDCAN stores the following information in the message RAM.
 - RX FIFO 1   
 - Tx event FIFO   
 - Tx Buffers   
+- Trigger memory   
 
 Depending on the STM32 model, either a fixed or a variable memory area is used.   
+
+- Structure of the fixed message RAM   
+	The message RAM is 32-bits wide. The FDCAN module is configured to allocate up to 212 words in it.   
+	<img width="464" height="243" alt="fixed-message-ram" src="https://github.com/user-attachments/assets/d7aa9f2e-5b75-49c5-9ad4-39ca23d4e53f" />
+
+- Structure of the  variable Message RAM   
+	The message RAM is 32-bits wide. The FDCAN module can be configured to allocate up to 2560 words in the message RAM.   
+	<img width="464" height="322" alt="variable-message-ram" src="https://github.com/user-attachments/assets/7fabef48-b26a-46fa-8826-8790f9f1b6a1" />
+
 This can be verified in the ```FDCAN``` section of the reference manual for each model.   
 In this project, this is specified in ACANFD_STM32_xxx-settings.h.   
 
